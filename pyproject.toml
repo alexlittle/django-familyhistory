@@ -77,12 +77,12 @@ dev = [
     "wheel==0.48.0",
     "pytest-cov==7.1.0",
     "Sphinx==9.1.0",
-    "sphinx_rtd_theme==3.1.0",
+    "sphinx_rtd_theme==3.1.1",
     "interrogate==1.7.0",
     "pydoclint==0.12.0",
     "setuptools==84.2.1",
     "djangorestframework-stubs==3.18.2",
-    "ruff==0.17.7",
+    "ruff==0.17.8",
     "django-debug-toolbar",
     "pytest-dotenv==0.5.2",
 ]
@@ -90,7 +90,7 @@ local = [
     "django-extensions==4.1",
 ]
 deploy = [
-    "mod-wsgi==6.1.1"
+    "mod-wsgi==6.1.2"
 ]
 
 [tool.uv]
