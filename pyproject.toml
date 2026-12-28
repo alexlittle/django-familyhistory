@@ -18,7 +18,7 @@ dependencies = [
     "django-tinymce==5.0.0",
     "mysqlclient==2.3.2",
     "Pillow==13.0.0",
-    "sorl-thumbnail==13.5.0",
+    "sorl-thumbnail==13.5.1",
     "djangorestframework==3.18.3",
     "nh3==0.3.8",
 
@@ -79,7 +79,7 @@ dev = [
     "Sphinx==9.1.0",
     "sphinx_rtd_theme==3.1.1",
     "interrogate==1.7.0",
-    "pydoclint==0.12.0",
+    "pydoclint==0.12.1",
     "setuptools==84.2.1",
     "djangorestframework-stubs==3.18.2",
     "ruff==0.17.8",

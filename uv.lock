@@ -564,7 +564,7 @@ requires-dist = [
     { name = "mysqlclient", specifier = "==2.3.2" },
     { name = "nh3", specifier = "==0.3.8" },
     { name = "pillow", specifier = "==13.0.0" },
-    { name = "sorl-thumbnail", specifier = "==13.5.0" },
+    { name = "sorl-thumbnail", specifier = "==13.5.1" },
 ]
 
 [package.metadata.requires-dev]
@@ -574,7 +574,7 @@ dev = [
     { name = "django-debug-toolbar" },
     { name = "djangorestframework-stubs", specifier = "==3.18.2" },
     { name = "interrogate", specifier = "==1.7.0" },
-    { name = "pydoclint", specifier = "==0.12.0" },
+    { name = "pydoclint", specifier = "==0.12.1" },
     { name = "pytest", specifier = "==9.2.0" },
     { name = "pytest-cov", specifier = "==7.1.0" },
     { name = "pytest-django", specifier = "==4.14.0" },
@@ -1006,15 +1006,15 @@ wheels = [
 
 [[package]]
 name = "pydoclint"
-version = "0.12.0"
+version = "0.12.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
     { name = "docstring-parser-fork" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9b/f7/ae03ad83f47dfee8a468544e4b77b254940299b15f9710e00450a5034729/pydoclint-0.12.0.tar.gz", hash = "sha256:ac061ae24381547e41d5a45044a1f88c87a54541b67ec959bd5160c69256482c", size = 255216, upload-time = "2026-10-28T06:48:34.428Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/da/47/b2cf8b87fedd344050d0410bcf6193d3055e77d9a1eb85a3e57272b9f2ee/pydoclint-0.12.1.tar.gz", hash = "sha256:57db9d1cb6adcca5abc861b56bb0acefbf4fe49346ef15b28f9dfff3e641bc9e", size = 280303, upload-time = "2026-12-24T08:17:49.715Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6e/45/9aea4898fcfbb3ed973eb23f6b83c677bb8bcecb59e9681fae6da82bb3be/pydoclint-0.12.0-py3-none-any.whl", hash = "sha256:28f5763a865cb19b54883dfe68b05b01d2c2fc2e8d59dcf424cc345bc976a689", size = 99545, upload-time = "2026-10-28T06:48:33.34Z" },
+    { url = "https://files.pythonhosted.org/packages/20/dc/fd89109eb052b7fcffe9f2bdea4d8158aa612806566fd6864606bd1e1548/pydoclint-0.12.1-py3-none-any.whl", hash = "sha256:b4db1244f981ca5ea4658d7969861dd8090a5ea0fd7a72bcff0bd9c15095fdcf", size = 102967, upload-time = "2026-12-24T08:17:48.816Z" },
 ]
 
 [[package]]
@@ -1238,11 +1238,11 @@ wheels = [
 
 [[package]]
 name = "sorl-thumbnail"
-version = "13.5.0"
+version = "13.5.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/71/20/bcc5ba053a9850f9fc2cbb8c7a07871a3c5b21a1310342b7669ba4280120/sorl_thumbnail-13.5.0.tar.gz", hash = "sha256:7cf37e66844922cf454d04640072740deac7ce4a98db5df62ecd5bc4d9c61937", size = 773962, upload-time = "2026-11-15T00:03:03.134Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ec/56/52db78597e85c168a29a382f156768f1d016f8777d6ba78525f1812e69f4/sorl_thumbnail-13.5.1.tar.gz", hash = "sha256:89fd9eac116172399cf92d4c2393ab1acd29452514840ef0844048e0557accea", size = 776460, upload-time = "2026-12-23T00:15:54.116Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cc/75/d519cd33ea7aa3bcc70d8cee8f3a9b1ade280d9366de2efa679b94ffd220/sorl_thumbnail-13.5.0-py3-none-any.whl", hash = "sha256:e8965d2f64bd1ee363951641b0fa2b0dd3535de380561171f8fe03c9ccc24b6a", size = 47472, upload-time = "2026-11-15T00:03:01.657Z" },
+    { url = "https://files.pythonhosted.org/packages/9c/51/2b6432c7d52a2bd3bb3fcac8fd221cbec8f178346ae0a215e86d8669c9dd/sorl_thumbnail-13.5.1-py3-none-any.whl", hash = "sha256:654b36debfb142aeab8db8651780d1de473c353f0596f389fe9997ecf8f2d635", size = 48308, upload-time = "2026-12-23T00:15:52.989Z" },
 ]
 
 [[package]]
